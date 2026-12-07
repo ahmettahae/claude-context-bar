@@ -1,0 +1,13 @@
+{
+  "name": "context-bar",
+  "owner": {
+    "name": "ahmettahae"
+  },
+  "plugins": [
+    {
+      "name": "context-bar",
+      "source": "./",
+      "description": "A thin context window bar above the prompt, with quarter marks and a compact button"
+    }
+  ]
+}

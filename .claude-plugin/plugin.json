@@ -1,0 +1,7 @@
+{
+  "name": "context-bar",
+  "version": "0.1.0",
+  "description": "A thin context window bar above the prompt, with quarter marks and a compact button",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
