@@ -7,6 +7,22 @@ A thin context window bar above the prompt in the Claude Code desktop app.
 - Orange, darker from 75%, red from 90%
 - A compact button (`⇥⇤`) that asks before running `/compact`
 
+## Preview
+
+Rendered with the mod's own drawing code.
+
+Below 75%
+
+![39% used](docs/normal.svg)
+
+From 75%
+
+![76% used](docs/warning.svg)
+
+From 90%
+
+![90% used](docs/critical.svg)
+
 ## Install
 
 Type this in a terminal Claude Code session:
