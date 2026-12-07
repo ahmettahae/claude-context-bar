@@ -16,3 +16,7 @@ Type this in a terminal Claude Code session:
 ```
 
 Desktop app only: the bar is drawn with SVG and is not shown in the terminal.
+
+## Contact
+
+ahmettahae@gmail.com
